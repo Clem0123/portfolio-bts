@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Réalisations — Clément Caloone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow-orb glow-orb--1"></div>
+<div class="glow-orb glow-orb--2"></div>
+<div class="scanline"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">&lt;C.Caloone /&gt;</a>
+  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="presentation.html">Présentation</a></li>
+    <li><a href="alternance.html">Alternance</a></li>
+    <li><a href="realisations.html" class="active">Réalisations</a></li>
+    <li><a href="synthese.html">Synthèse</a></li>
+    <li><a href="veille.html">Veille</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="section-label">Réalisations professionnelles</div>
+  <h1 class="page-title">Mes projets & productions</h1>
+  <p class="page-subtitle">Résultats de mes travaux en Ateliers Professionnels (AP) et réalisations en milieu professionnel.</p>
+
+  <div class="reveal">
+    <div class="section-label" style="margin-top: 2rem;">En formation</div>
+    <h2 style="font-size: 1.6rem; font-weight: 600; margin-bottom: 1.5rem;">Réalisations en cours de formation</h2>
+    <div class="card-grid">
+      <div class="card"><div class="project-number">01</div><h3>Mise en place de baie de brassage</h3><p>Installation et organisation d'une baie de brassage complète en environnement professionnel : câblage structuré, repérage, raccordement et tests de connectivité.</p><div class="tags"><span class="tag">Câblage RJ45</span><span class="tag">Baie 19"</span><span class="tag">Panneau de brassage</span><span class="tag">Switch</span></div><div style="margin-top: 1.25rem;"><a href="#" class="btn btn--outline btn--small">📄 Voir la documentation</a></div></div>
+      <div class="card"><div class="project-number">02</div><h3>Administration WatchDoc</h3><p>Configuration et gestion de la solution WatchDoc pour le suivi des impressions : ajout d'imprimantes, gestion des files d'attente, suivi des quotas.</p><div class="tags"><span class="tag">WatchDoc</span><span class="tag">Serveur d'impression</span><span class="tag">Windows Server</span></div><div style="margin-top: 1.25rem;"><a href="#" class="btn btn--outline btn--small">📄 Voir la documentation</a></div></div>
+      <div class="card"><div class="project-number">03</div><h3>Gestion de parc informatique</h3><p>Mise en place et suivi de l'inventaire du matériel informatique : réception, déploiement, étiquetage et mise à jour de la base de données.</p><div class="tags"><span class="tag">Inventaire</span><span class="tag">GLPI</span><span class="tag">Déploiement</span></div><div style="margin-top: 1.25rem;"><a href="#" class="btn btn--outline btn--small">📄 Voir la documentation</a></div></div>
+      <div class="card"><div class="project-number">04</div><h3>Support & Assistance utilisateurs</h3><p>Prise en charge complète du support utilisateurs : diagnostic, résolution d'incidents, accompagnement aux outils métier et suivi des tickets.</p><div class="tags"><span class="tag">Ticketing</span><span class="tag">Active Directory</span><span class="tag">Diagnostic</span></div><div style="margin-top: 1.25rem;"><a href="#" class="btn btn--outline btn--small">📄 Voir la documentation</a></div></div>
+    </div>
+  </div>
+
+  <div style="margin-top: 4rem;" class="reveal">
+    <div class="section-label">Documents & Productions</div>
+    <h2 style="font-size: 1.6rem; font-weight: 600; margin-bottom: 1.5rem;">Productions associées</h2>
+    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Chaque réalisation est accompagnée de documents de production. Vous pouvez les consulter et les télécharger ci-dessous.</p>
+    <div class="info-card" style="max-width: 700px;">
+      <div class="info-item"><span class="label">📄 Document</span><span class="value">Action</span></div>
+      <div class="info-item"><span style="color: var(--text-secondary);">Fiche de procédure — Baie de brassage</span><span><a href="#" class="btn btn--outline btn--small" style="padding: 0.3rem 0.8rem; font-size: 0.75rem;">Télécharger</a></span></div>
+      <div class="info-item"><span style="color: var(--text-secondary);">Documentation WatchDoc</span><span><a href="#" class="btn btn--outline btn--small" style="padding: 0.3rem 0.8rem; font-size: 0.75rem;">Télécharger</a></span></div>
+      <div class="info-item"><span style="color: var(--text-secondary);">Procédure inventaire & déploiement</span><span><a href="#" class="btn btn--outline btn--small" style="padding: 0.3rem 0.8rem; font-size: 0.75rem;">Télécharger</a></span></div>
+      <div class="info-item"><span style="color: var(--text-secondary);">Guide support utilisateurs</span><span><a href="#" class="btn btn--outline btn--small" style="padding: 0.3rem 0.8rem; font-size: 0.75rem;">Télécharger</a></span></div>
+    </div>
+    <p style="color: var(--text-muted); font-size: 0.82rem; margin-top: 1rem; font-style: italic;">💡 Les documents seront ajoutés au fur et à mesure de la progression des travaux.</p>
+  </div>
+</div>
+
+<footer><p>&lt;/&gt; Clément Caloone — Portfolio BTS SIO SISR — 2026</p></footer>
+<script>const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 }); document.querySelectorAll('.reveal').forEach(el => observer.observe(el));</script>
+</body>
+</html>

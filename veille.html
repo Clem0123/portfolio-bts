@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veille technologique — Clément Caloone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow-orb glow-orb--1"></div>
+<div class="glow-orb glow-orb--2"></div>
+<div class="scanline"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">&lt;C.Caloone /&gt;</a>
+  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="presentation.html">Présentation</a></li>
+    <li><a href="alternance.html">Alternance</a></li>
+    <li><a href="realisations.html">Réalisations</a></li>
+    <li><a href="synthese.html">Synthèse</a></li>
+    <li><a href="veille.html" class="active">Veille</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="section-label">Veille technologique</div>
+  <h1 class="page-title">Rester à jour</h1>
+  <p class="page-subtitle">Ma démarche de veille technologique : thèmes suivis, outils utilisés et résultats de mes recherches.</p>
+
+  <div class="context-box reveal">
+    <div>
+      <h3>Qu'est-ce que la veille technologique ?</h3>
+      <p>La veille technologique consiste à surveiller en permanence les évolutions techniques, les innovations et les tendances dans un domaine donné. En tant qu'étudiant en SISR, il est essentiel de se tenir informé des nouveautés en matière de réseaux, systèmes, cybersécurité et infrastructure IT.</p>
+    </div>
+    <div class="context-logo" style="background: var(--bg-secondary); font-size: 2.5rem; color: var(--cyan);">📡</div>
+  </div>
+
+  <div class="veille-grid reveal" style="margin-top: 3rem;">
+    <div class="card veille-card"><div class="card-icon">🎯</div><h3>Thèmes de veille</h3><p>Mes axes de veille portent sur les sujets clés du métier de technicien SISR :</p>
+      <ul><li>Évolution des infrastructures réseau (Wi-Fi 7, 10 GbE, SD-WAN)</li><li>Cybersécurité : menaces, bonnes pratiques, modèle Zero Trust</li><li>Cloud computing et virtualisation d'infrastructure</li><li>Automatisation et scripting (Ansible, PowerShell)</li><li>Évolution des systèmes d'exploitation serveur</li></ul>
+    </div>
+    <div class="card veille-card"><div class="card-icon">🔍</div><h3>Outils & Sources</h3><p>Pour mener ma veille, j'utilise des outils et sources fiables :</p>
+      <ul><li>Feedly — agrégateur de flux RSS</li><li>Le Monde Informatique / ZDNet France</li><li>Reddit — r/sysadmin, r/networking</li><li>Documentation officielle Microsoft</li><li>Blogs spécialisés (IT-Connect, Cisco, etc.)</li><li>YouTube — chaînes tech et tutoriels</li></ul>
+    </div>
+  </div>
+
+  <div style="margin-top: 3rem;" class="reveal">
+    <div class="section-label">Méthodologie</div>
+    <h2 style="font-size: 1.6rem; font-weight: 600; margin-bottom: 1.5rem;">Ma démarche de veille</h2>
+    <div class="card-grid">
+      <div class="card"><div style="color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; margin-bottom: 0.75rem;">ÉTAPE 01</div><h3>Collecte</h3><p>Abonnement à des flux RSS, newsletters et communautés en ligne. Surveillance automatisée via Feedly et alertes Google.</p></div>
+      <div class="card"><div style="color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; margin-bottom: 0.75rem;">ÉTAPE 02</div><h3>Tri & Analyse</h3><p>Sélection des informations pertinentes, vérification des sources et recoupement des données avec plusieurs publications.</p></div>
+      <div class="card"><div style="color: var(--cyan); font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; margin-bottom: 0.75rem;">ÉTAPE 03</div><h3>Synthèse & Partage</h3><p>Rédaction de fiches de synthèse et documentation des découvertes. Partage avec l'équipe et intégration dans les pratiques.</p></div>
+    </div>
+  </div>
+
+  <div style="margin-top: 3rem;" class="reveal">
+    <div class="section-label">Résultats</div>
+    <h2 style="font-size: 1.6rem; font-weight: 600; margin-bottom: 1.5rem;">Articles & Découvertes</h2>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-date">Réseau</div><h3>Wi-Fi 7 : la prochaine révolution sans fil</h3><p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.7;">Le Wi-Fi 7 (802.11be) promet des débits théoriques allant jusqu'à 46 Gbps, une latence réduite et une meilleure gestion du multi-utilisateur. Cette norme impactera directement les infrastructures réseau des entreprises.</p><div class="tags"><span class="tag">Wi-Fi 7</span><span class="tag">802.11be</span><span class="tag">Infrastructure</span></div></div>
+      <div class="timeline-item"><div class="timeline-date">Cybersécurité</div><h3>Le modèle Zero Trust</h3><p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.7;">Le Zero Trust est un modèle de sécurité qui consiste à ne jamais faire confiance par défaut, même aux utilisateurs internes. Chaque accès est vérifié et authentifié, renforçant considérablement la sécurité des SI.</p><div class="tags"><span class="tag">Zero Trust</span><span class="tag">Sécurité</span><span class="tag">Authentification</span></div></div>
+      <div class="timeline-item"><div class="timeline-date">Infrastructure</div><h3>SD-WAN : simplifier la gestion multi-sites</h3><p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.7;">Le SD-WAN permet de gérer un réseau étendu de manière logicielle, en simplifiant le routage, en améliorant les performances et en réduisant les coûts par rapport aux solutions WAN traditionnelles.</p><div class="tags"><span class="tag">SD-WAN</span><span class="tag">Réseau</span><span class="tag">Cloud</span></div></div>
+    </div>
+    <p style="color: var(--text-muted); font-size: 0.82rem; margin-top: 1rem; font-style: italic;">💡 Cette section sera enrichie régulièrement avec les résultats de ma veille.</p>
+  </div>
+
+  <div class="terminal reveal" style="margin-top: 2rem;">
+    <div class="terminal-bar"><div class="terminal-dot terminal-dot--red"></div><div class="terminal-dot terminal-dot--yellow"></div><div class="terminal-dot terminal-dot--green"></div></div>
+    <div class="terminal-body">
+      <div><span class="comment">// veille.sh — flux RSS automatisé</span></div>
+      <div><span class="prompt">$</span> <span class="output">curl -s feeds.rss | grep "infrastructure"</span></div>
+      <div><span class="prompt">→</span> Wi-Fi 7 : débit théorique jusqu'à 46 Gbps</div>
+      <div><span class="prompt">→</span> Zero Trust : nouveau standard de sécurité réseau</div>
+      <div><span class="prompt">→</span> SD-WAN : gestion simplifiée des réseaux multi-sites</div>
+      <div><span class="prompt">$</span> <span class="output">echo "Veille active..." █</span></div>
+    </div>
+  </div>
+</div>
+
+<footer><p>&lt;/&gt; Clément Caloone — Portfolio BTS SIO SISR — 2026</p></footer>
+<script>const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 }); document.querySelectorAll('.reveal').forEach(el => observer.observe(el));</script>
+</body>
+</html>

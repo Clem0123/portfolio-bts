@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alternance — Clément Caloone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow-orb glow-orb--1"></div>
+<div class="glow-orb glow-orb--2"></div>
+<div class="scanline"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">&lt;C.Caloone /&gt;</a>
+  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="presentation.html">Présentation</a></li>
+    <li><a href="alternance.html" class="active">Alternance</a></li>
+    <li><a href="realisations.html">Réalisations</a></li>
+    <li><a href="synthese.html">Synthèse</a></li>
+    <li><a href="veille.html">Veille</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="section-label">Alternance</div>
+  <h1 class="page-title">Mon entreprise & mes missions</h1>
+  <p class="page-subtitle">Contexte professionnel de mon alternance à la MSA Bordeaux et détail des travaux effectués.</p>
+
+  <div class="context-box reveal">
+    <div>
+      <h3>MSA Bordeaux</h3>
+      <p>La <strong style="color:var(--text-primary)">Mutualité Sociale Agricole (MSA)</strong> est l'organisme de protection sociale du monde agricole en France. Elle gère l'ensemble des prestations sociales (santé, famille, retraite, accidents du travail) pour les exploitants et salariés agricoles.</p>
+      <p style="margin-top: 0.75rem;">Le site de Bordeaux dispose d'un <strong style="color:var(--text-primary)">service informatique</strong> en charge de l'administration du parc, du réseau, de la sécurité et du support aux utilisateurs pour l'ensemble des collaborateurs de la structure.</p>
+    </div>
+    <div class="context-logo"><img src="msa-logo.jpg" alt="Logo MSA"></div>
+  </div>
+
+  <div class="photo-grid reveal" style="grid-template-columns: 1fr;">
+    <div class="photo-item" style="aspect-ratio: 21/9; max-height: 350px;">
+      <img src="msa-batiment.jpg" alt="La Maison du Paysan — MSA Bordeaux">
+      <div class="caption">La Maison du Paysan — Siège MSA Bordeaux</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 4rem;" class="reveal">
+    <div class="section-label">Missions</div>
+    <h2 class="page-title" style="font-size: 2rem;">Travaux effectués en entreprise</h2>
+    <div class="timeline" style="margin-top: 2rem;">
+      <div class="timeline-item">
+        <div class="timeline-date">Mission principale</div>
+        <h3>Assistance aux utilisateurs</h3>
+        <div class="timeline-company">Support technique de niveau 1 et 2</div>
+        <ul class="mission-list">
+          <li>Prise en charge des demandes et incidents via le système de ticketing</li>
+          <li>Diagnostic des pannes matérielles et logicielles (postes, périphériques, réseau)</li>
+          <li>Accompagnement et formation des utilisateurs aux outils métier</li>
+          <li>Résolution des incidents liés à l'Active Directory (comptes, mots de passe, accès)</li>
+          <li>Suivi et clôture des tickets dans le respect des SLA</li>
+        </ul>
+        <div class="tags"><span class="tag">Support N1/N2</span><span class="tag">Ticketing</span><span class="tag">Active Directory</span><span class="tag">Diagnostic</span></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Mission infrastructure</div>
+        <h3>Mise en place de baies de brassage</h3>
+        <div class="timeline-company">Infrastructure réseau physique</div>
+        <ul class="mission-list">
+          <li>Installation et organisation de baies de brassage 19 pouces</li>
+          <li>Câblage structuré : raccordement des panneaux de brassage, passage de câbles</li>
+          <li>Étiquetage et repérage des connexions réseau</li>
+          <li>Brassage : connexion des prises murales aux ports de switches</li>
+          <li>Tests de connectivité et certification du câblage</li>
+        </ul>
+        <div class="tags"><span class="tag">Baie 19"</span><span class="tag">RJ45</span><span class="tag">Panneau de brassage</span><span class="tag">Switch</span></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Mission gestion</div>
+        <h3>Gestion du stock informatique</h3>
+        <div class="timeline-company">Parc informatique et inventaire</div>
+        <ul class="mission-list">
+          <li>Réception, contrôle et enregistrement du matériel informatique</li>
+          <li>Étiquetage et mise en stock du matériel (postes, écrans, périphériques)</li>
+          <li>Préparation et déploiement des postes de travail</li>
+          <li>Mise à jour de la base d'inventaire (GLPI ou outil interne)</li>
+          <li>Gestion des sorties de stock et affectation du matériel aux utilisateurs</li>
+        </ul>
+        <div class="tags"><span class="tag">Inventaire</span><span class="tag">Déploiement</span><span class="tag">GLPI</span><span class="tag">Masterisation</span></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-date">Mission serveur</div>
+        <h3>Gestion des serveurs d'impression — WatchDoc</h3>
+        <div class="timeline-company">Administration et supervision des impressions</div>
+        <ul class="mission-list">
+          <li>Administration de la solution WatchDoc pour le suivi des impressions</li>
+          <li>Configuration et ajout d'imprimantes sur le serveur d'impression</li>
+          <li>Gestion des files d'attente et résolution des incidents d'impression</li>
+          <li>Suivi des quotas et statistiques d'impression par service</li>
+          <li>Installation et mise à jour des drivers d'impression</li>
+        </ul>
+        <div class="tags"><span class="tag">WatchDoc</span><span class="tag">Windows Server</span><span class="tag">Serveur d'impression</span><span class="tag">Drivers</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer><p>&lt;/&gt; Clément Caloone — Portfolio BTS SIO SISR — 2026</p></footer>
+<script>const observer = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 }); document.querySelectorAll('.reveal').forEach(el => observer.observe(el));</script>
+</body>
+</html>

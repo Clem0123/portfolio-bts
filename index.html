@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clément Caloone — Portfolio BTS SIO SISR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow-orb glow-orb--1"></div>
+<div class="glow-orb glow-orb--2"></div>
+<div class="scanline"></div>
+
+<nav>
+  <a href="index.html" class="nav-logo">&lt;C.Caloone /&gt;</a>
+  <button class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Accueil</a></li>
+    <li><a href="presentation.html">Présentation</a></li>
+    <li><a href="alternance.html">Alternance</a></li>
+    <li><a href="realisations.html">Réalisations</a></li>
+    <li><a href="synthese.html">Synthèse</a></li>
+    <li><a href="veille.html">Veille</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+  <div class="hero">
+    <div class="hero-tag">// BTS SIO — Option SISR</div>
+    <h1 class="hero-name">Clément<br><span class="gradient">Caloone</span></h1>
+    <p class="hero-subtitle">Technicien Systèmes, Réseaux & Infrastructures</p>
+    <p class="hero-desc">
+      Bienvenue sur mon portfolio. Étudiant en BTS Services Informatiques aux Organisations, spécialité
+      <strong style="color:var(--text-primary)">Solutions d'Infrastructure, Systèmes et Réseaux</strong>,
+      je vous présente ici mon parcours, mes compétences et mes réalisations professionnelles
+      effectuées au cours de ma formation en alternance.
+    </p>
+    <div class="hero-cta">
+      <a href="presentation.html" class="btn btn--primary">Découvrir mon profil</a>
+      <a href="alternance.html" class="btn btn--outline">Mon alternance</a>
+      <a href="realisations.html" class="btn btn--outline">Mes réalisations</a>
+    </div>
+    <div class="hero-banner">
+      <img src="msa-batiment.jpg" alt="La Maison du Paysan — MSA Bordeaux">
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">🖧</div>
+        <h3>Infrastructure Réseau</h3>
+        <p>Mise en place de baies de brassage, câblage structuré, configuration d'équipements réseau.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🖥️</div>
+        <h3>Administration Serveurs</h3>
+        <p>Gestion Active Directory, DHCP, DNS, serveurs d'impression et solutions WatchDoc.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🛠️</div>
+        <h3>Support Utilisateurs</h3>
+        <p>Assistance technique, diagnostic, gestion de parc et stock informatique en entreprise.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer><p>&lt;/&gt; Clément Caloone — Portfolio BTS SIO SISR — 2026</p></footer>
+<script>
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
